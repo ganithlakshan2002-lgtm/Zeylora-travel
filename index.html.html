@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Sri Lanka with Zeylora Travels. Budget and luxury holidays, private tours and unforgettable island experiences.">
+  <meta name="keywords" content="Sri Lanka tours, Sri Lanka travel agency, Sigiriya tours, Negombo tours, Colombo tours, Ella tours, Zeylora Travels">
+  <meta name="theme-color" content="#073b4c">
+  <meta property="og:title" content="Zeylora Travels | Explore Sri Lanka. Travel with Comfort.">
+  <meta property="og:description" content="Discover Sri Lanka with budget and luxury holiday packages from Zeylora Travels.">
+  <title>Zeylora Travels | Explore Sri Lanka. Travel with Comfort.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ocean:#073b4c;--ocean2:#0b5360;--teal:#168b83;--gold:#e7ad52;--cream:#fbf8f1;--ink:#18343a;--muted:#6b7d7e;--white:#fff;--shadow:0 16px 45px rgba(7,59,76,.12);--radius:22px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Poppins,Arial,sans-serif;line-height:1.65}img{display:block;width:100%;object-fit:cover}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}.container{width:min(1160px,91%);margin:auto}.eyebrow{color:var(--teal);font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.section{padding:92px 0}.section-head{max-width:680px;margin:0 auto 42px;text-align:center}.section-head h2,.about-copy h2{font:600 clamp(2rem,4vw,3.2rem)/1.15 "Playfair Display",serif;color:var(--ocean);margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:13px 23px;background:var(--gold);color:var(--ocean);font-weight:700;cursor:pointer;transition:.25s;box-shadow:0 8px 20px #e7ad5233}.btn:hover{transform:translateY(-3px);background:#f0bd6b}.btn-outline{background:transparent;border:1px solid #ffffffaa;color:#fff;box-shadow:none}.btn-outline:hover{background:#ffffff20;color:#fff}.btn-dark{background:var(--ocean);color:#fff}.btn-dark:hover{background:var(--teal)}
+    /* Navigation */
+    .nav{height:78px;position:sticky;top:0;z-index:20;background:#fbf8f1ee;backdrop-filter:blur(14px);border-bottom:1px solid #073b4c12}.nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;color:var(--ocean);font:700 1.42rem "Playfair Display",serif;white-space:nowrap}.brand-mark{width:37px;height:37px;border-radius:50% 50% 50% 8px;display:grid;place-items:center;background:var(--ocean);color:var(--gold);font:700 1.1rem "Playfair Display",serif;transform:rotate(-8deg)}.brand small{display:block;font:500 .52rem Poppins,sans-serif;letter-spacing:.13em;color:var(--teal);margin-top:-3px}.nav-links{display:flex;align-items:center;gap:25px;font-size:.84rem;font-weight:500}.nav-links a{transition:.2s}.nav-links a:hover{color:var(--teal)}.nav-actions{display:flex;align-items:center;gap:12px}.nav-actions .btn{padding:10px 18px;font-size:.82rem}.currency{border:1px solid #d8e1dc;background:transparent;border-radius:30px;padding:8px;color:var(--ocean)}.menu-toggle{display:none;background:none;border:0;font-size:1.7rem;color:var(--ocean);cursor:pointer}
+    /* Hero */
+    .hero{min-height:690px;height:calc(100vh - 78px);max-height:850px;position:relative;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(3,31,42,.78),rgba(3,31,42,.35) 58%,rgba(3,31,42,.12)),url('https://images.unsplash.com/photo-1588598198321-9735fd5e1b5c?auto=format&fit=crop&w=2000&q=85') center/cover}.hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--cream))}.hero-content{position:relative;z-index:1;padding-bottom:60px}.hero .eyebrow{color:#f5c778}.hero h1{font:600 clamp(3rem,7vw,6rem)/1.04 "Playfair Display",serif;max-width:780px;margin:16px 0}.hero h1 em{color:#f3c477;font-weight:500}.hero p{max-width:550px;color:#f3f4ee;font-size:1.02rem;margin-bottom:28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.quick-search{position:absolute;z-index:2;bottom:34px;left:50%;transform:translateX(-50%);width:min(1040px,91%);background:#fff;border-radius:18px;padding:13px;display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:8px;box-shadow:var(--shadow);color:var(--ink)}.search-field{padding:7px 13px;border-right:1px solid #e8ece8}.search-field label{display:block;font-size:.68rem;font-weight:700;color:var(--teal);letter-spacing:.08em;text-transform:uppercase}.search-field input,.search-field select{border:0;outline:0;background:transparent;width:100%;padding:4px 0;color:var(--ink);font-size:.88rem}.quick-search .btn{align-self:center;white-space:nowrap}
+    /* Cards */
+    .destination-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.destination-card{height:265px;position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);isolation:isolate}.destination-card img{height:100%;transition:transform .6s}.destination-card:hover img{transform:scale(1.08)}.destination-card:after{content:"";position:absolute;inset:25% 0 0;background:linear-gradient(transparent,#061f27d9);z-index:0}.destination-card div{position:absolute;z-index:1;bottom:18px;left:20px;color:#fff}.destination-card h3{font:600 1.55rem "Playfair Display",serif;margin:0}.destination-card span{font-size:.75rem;color:#f6d18e}.international{margin-top:42px;padding:27px 30px;background:#eaf2ec;border-radius:var(--radius);display:flex;align-items:center;justify-content:space-between;gap:20px}.international h3{font:600 1.55rem "Playfair Display",serif;color:var(--ocean);margin:0}.international p{margin:4px 0 0;color:var(--muted);font-size:.86rem}.country-list{display:flex;gap:10px;flex-wrap:wrap}.country-pill{background:#fff;border:1px solid #dce8df;padding:9px 16px;border-radius:30px;font-size:.82rem;font-weight:600;color:var(--ocean)}
+    .packages-section{background:#f1f5ef}.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:-12px 0 32px}.filter{border:1px solid #d8e4dc;background:transparent;border-radius:30px;padding:9px 18px;color:var(--ocean);cursor:pointer;font-size:.82rem}.filter.active,.filter:hover{background:var(--ocean);color:#fff;border-color:var(--ocean)}.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.package-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.25s}.package-card:hover{transform:translateY(-6px)}.package-img{height:220px;position:relative}.package-img img{height:100%}.duration{position:absolute;top:15px;left:15px;background:#fff;padding:7px 12px;border-radius:30px;font-size:.72rem;font-weight:700;color:var(--ocean)}.package-body{padding:21px}.package-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.package-body h3{font:600 1.4rem "Playfair Display",serif;color:var(--ocean);margin:0}.rating{white-space:nowrap;color:#bd842c;font-size:.8rem;font-weight:700}.package-body p{color:var(--muted);font-size:.83rem;margin:9px 0 17px}.package-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #edf0eb;padding-top:15px}.price{font-weight:700;color:var(--ocean);font-size:1.15rem}.price small{display:block;color:var(--muted);font-weight:400;font-size:.66rem}.package-bottom .btn{padding:9px 15px;font-size:.78rem}
+    /* Booking */
+    .booking-wrap{display:grid;grid-template-columns:.8fr 1.2fr;background:var(--ocean);border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}.booking-intro{padding:48px 42px;color:#fff;background:linear-gradient(145deg,#073b4c,#0b6868)}.booking-intro .eyebrow{color:#f3c477}.booking-intro h2{font:600 2.5rem/1.12 "Playfair Display",serif;margin:14px 0}.booking-intro p{color:#d6e4df;font-size:.9rem}.booking-points{margin-top:30px;display:grid;gap:14px;font-size:.85rem;color:#e6efeb}.booking-form{padding:42px;background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:.75rem;font-weight:600;color:var(--ocean)}.field input,.field select,.field textarea{width:100%;border:1px solid #dce5df;border-radius:10px;padding:12px 13px;outline:0;background:#fff;color:var(--ink);font-size:.84rem}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px #168b8317}.field textarea{resize:vertical;min-height:90px}.booking-form .btn{grid-column:1/-1;justify-self:start}.form-message{grid-column:1/-1;margin:0;color:#137a56;font-size:.85rem;font-weight:600;display:none}
+    /* Why / testimonials */
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.why-card{text-align:center;padding:28px 18px;border-radius:18px;background:#fff;box-shadow:0 8px 30px #073b4c0b}.why-icon{width:58px;height:58px;border-radius:18px;background:#e8f3ed;color:var(--teal);display:grid;place-items:center;margin:0 auto 17px;font-size:1.55rem}.why-card h3{font:600 1.22rem "Playfair Display",serif;color:var(--ocean);margin:0 0 8px}.why-card p{font-size:.8rem;color:var(--muted);margin:0}.testimonials{background:var(--ocean);color:#fff}.testimonials .section-head h2{color:#fff}.testimonials .section-head p{color:#c7d9d6}.review-card{max-width:760px;margin:auto;text-align:center;padding:38px 45px;border:1px solid #ffffff2b;border-radius:24px;background:#ffffff0c}.stars{color:#f3c477;letter-spacing:4px}.review-card blockquote{font:500 clamp(1.2rem,2.5vw,1.7rem)/1.5 "Playfair Display",serif;margin:20px 0}.review-person{font-size:.82rem;color:#d3e2df}.carousel-controls{display:flex;justify-content:center;gap:12px;margin-top:24px}.carousel-controls button{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff77;background:transparent;color:#fff;cursor:pointer}.carousel-controls button:hover{background:#ffffff20}
+    /* About / gallery / contact */
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about-photos{position:relative;padding:0 40px 35px 0}.about-photos img{height:460px;border-radius:25px;box-shadow:var(--shadow)}.about-photos .small-photo{position:absolute;width:46%;height:190px;right:0;bottom:0;border:8px solid var(--cream)}.about-copy p{color:var(--muted);font-size:.92rem}.about-stat{display:flex;gap:30px;margin-top:25px}.about-stat strong{display:block;color:var(--teal);font:700 1.8rem "Playfair Display",serif}.about-stat span{font-size:.73rem;color:var(--muted)}.gallery-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:190px 190px;gap:14px}.gallery-grid img{height:100%;border-radius:17px;transition:.3s}.gallery-grid img:hover{transform:scale(1.02)}.gallery-grid img:first-child{grid-row:span 2}.gallery-grid img:last-child{grid-column:2/4}
+    .contact-section{background:#edf3ed}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px}.contact-info h2{font:600 2.7rem/1.1 "Playfair Display",serif;color:var(--ocean);margin:10px 0 15px}.contact-info p{color:var(--muted);font-size:.9rem}.contact-line{display:flex;gap:13px;align-items:center;margin:20px 0;color:var(--ocean);font-size:.88rem}.contact-line b{width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:#dcebe2;color:var(--teal)}.socials{display:flex;gap:10px;margin-top:24px}.socials a{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--ocean);color:#fff;font-size:.8rem}.contact-panel{background:#fff;border-radius:22px;padding:28px;box-shadow:var(--shadow)}.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:13px}.contact-form .field.full{grid-column:1/-1}.map-frame{width:100%;height:190px;border:0;border-radius:15px;margin-top:20px;filter:saturate(.8)}
+    footer{background:#052f3c;color:#d8e5e0;padding:55px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:35px}.footer-brand{color:#fff}.footer-grid p{font-size:.8rem;color:#b7cbc5}.footer-grid h4{color:#fff;font-size:.9rem;margin:5px 0 16px}.footer-links{display:grid;gap:9px;font-size:.8rem;color:#b7cbc5}.footer-links a:hover{color:#f3c477}.newsletter{display:flex;gap:6px;margin-top:12px}.newsletter input{min-width:0;width:100%;border:0;border-radius:30px;padding:10px 13px;font-size:.75rem}.newsletter button{border:0;border-radius:30px;padding:0 15px;background:var(--gold);color:var(--ocean);font-weight:700;cursor:pointer}.copyright{border-top:1px solid #ffffff22;margin-top:40px;padding-top:18px;text-align:center;font-size:.72rem;color:#9db7b0}
+    .whatsapp{position:fixed;right:22px;bottom:22px;z-index:15;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#20b86a;color:#fff;font-size:1.55rem;box-shadow:0 8px 25px #0003}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:950px){.nav-links{gap:14px}.nav-links a{font-size:.76rem}.destination-grid{grid-template-columns:repeat(2,1fr)}.package-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:720px){.nav{height:70px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;padding:20px 5%;background:var(--cream);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:15px}.nav-links.open{display:flex}.nav-links a{font-size:.9rem}.nav-actions .btn{display:none}.hero{height:790px;min-height:790px;max-height:none;background-position:58% center}.hero-content{padding-bottom:190px}.hero h1{font-size:3.35rem}.quick-search{bottom:20px;grid-template-columns:1fr 1fr;padding:12px}.search-field{border-right:0;border-bottom:1px solid #e8ece8}.quick-search .btn{grid-column:1/-1;width:100%}.section{padding:68px 0}.destination-grid,.package-grid{grid-template-columns:1fr 1fr;gap:12px}.destination-card{height:220px}.destination-card h3{font-size:1.25rem}.international{align-items:flex-start;flex-direction:column;padding:23px}.package-img{height:165px}.package-body{padding:15px}.package-body h3{font-size:1.15rem}.package-top{display:block}.rating{display:block;margin-top:5px}.package-bottom{align-items:flex-start;flex-direction:column;gap:10px}.booking-wrap,.about-grid,.contact-grid{grid-template-columns:1fr}.booking-intro{padding:32px}.booking-form{padding:25px}.about-grid{gap:35px}.about-photos{padding-right:25px}.about-photos img{height:350px}.about-photos .small-photo{height:145px}.gallery-grid{grid-template-rows:140px 140px;gap:8px}.footer-grid{gap:25px}.contact-form{grid-template-columns:1fr}.contact-form .field.full{grid-column:auto}}
+    @media(max-width:430px){.brand{font-size:1.15rem}.destination-grid,.package-grid{grid-template-columns:1fr}.destination-card{height:245px}.package-img{height:210px}.booking-form{grid-template-columns:1fr}.booking-form .field.full{grid-column:auto}.booking-form .btn,.form-message{grid-column:auto}.why-grid{gap:12px}.why-card{padding:22px 12px}.review-card{padding:28px 20px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child,.footer-grid>div:last-child{grid-column:1/-1}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home"><span class="brand-mark">Z</span><span>ZEYLORA<small>TRAVELS · SRI LANKA</small></span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#packages">Packages</a><a href="#booking">Book Now</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions"><a class="btn" href="#booking">Plan your trip ↗</a><button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button></div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <span class="eyebrow">Your Sri Lankan holiday starts here.</span>
+        <h1>Explore Sri Lanka.<br><em>Travel with Comfort.</em></h1>
+        <p>Discover Sri Lanka with flexible budget and luxury holidays, private tours and friendly local service.</p>
+        <div class="hero-actions"><a class="btn" href="#packages">Explore journeys ↗</a><a class="btn btn-outline" href="#about">Our story</a></div>
+      </div>
+      <form class="quick-search" id="quickSearch">
+        <div class="search-field"><label for="quickDestination">Where to?</label><select id="quickDestination"><option value="">Choose a destination</option><option>Sigiriya</option><option>Ella</option><option>Kandy</option><option>Galle</option><option>Mirissa</option><option>Yala</option></select></div>
+        <div class="search-field"><label for="quickDate">Travel date</label><input type="date" id="quickDate"></div>
+        <div class="search-field"><label for="quickGuests">Travellers</label><select id="quickGuests"><option>1 Traveller</option><option selected>2 Travellers</option><option>3 Travellers</option><option>4 Travellers</option><option>5+ Travellers</option></select></div>
+        <button class="btn btn-dark" type="submit">Find a journey →</button>
+      </form>
+    </section>
+
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">The island awaits</span><h2>Find your kind of paradise</h2><p>From ancient kingdoms and misty mountains to golden shores, every corner has a story.</p></div>
+        <div class="destination-grid">
+          <a class="destination-card reveal" href="#booking"><img loading="lazy" src="https://images.unsplash.com/photo-1588258524675-cd6f2b8e2c7e?auto=format&fit=crop&w=700&q=80" alt="Sigiriya rock fortress"><div><h3>Sigiriya</h3><span>Ancient wonders</span></div></a>
+          <a class="destination-card reveal" href="#booking"><img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Green mountain scenery in Ella"><div><h3>Ella</h3><span>Highland escapes</span></div></a>
+          <a class="destination-card reveal" href="#booking"><img loading="lazy" src="https://images.unsplash.com/photo-1590123732197-e7079d2ceb89?auto=format&fit=crop&w=700&q=80" alt="Temple in Kandy"><div><h3>Kandy</h3><span>Culture & heritage</span></div></a>
+          <a class="destination-card reveal" href="#booking"><img loading="lazy" src="https://images.unsplash.com/photo-1586613835341-3f2a5b9e2a1b?auto=format&fit=crop&w=700&q=80" alt="Galle coastal fort"><div><h3>Galle</h3><span>Coastal charm</span></div></a>
+          <a class="destination-card reveal" href="#booking"><img loading="lazy" src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=80" alt="Ocean waves at Mirissa"><div><h3>Mirissa</h3><span>Sun, sand & sea</span></div></a>
+          <a class="destination-card reveal" href="#booking"><img loading="lazy" src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=700&q=80" alt="Wildlife safari landscape"><div><h3>Yala</h3><span>Wild encounters</span></div></a>
+          <a class="destination-card reveal" href="#booking"><img loading="lazy" src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=700&q=80" alt="Misty green tea country"><div><h3>Nuwara Eliya</h3><span>Tea country</span></div></a>
+          <a class="destination-card reveal" href="#booking"><img loading="lazy" src="https://images.unsplash.com/photo-1606293926075-69a00dbesp?auto=format&fit=crop&w=700&q=80" alt="Ancient stone ruins"><div><h3>Anuradhapura</h3><span>Timeless heritage</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages-section" id="packages">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Find your perfect holiday</span><h2>Sri Lanka tour packages</h2><p>Choose an affordable budget holiday or enjoy a more exclusive luxury experience. All prices are planning estimates in Sri Lankan rupees.</p></div>
+        <div class="filters" role="group" aria-label="Filter packages">
+          <button class="filter active" data-filter="all">All tours</button>
+          <button class="filter" data-filter="day">One-day tours</button>
+          <button class="filter" data-filter="fourday">4-day holidays</button>
+          <button class="filter" data-filter="fiveday">5-day holiday</button>
+        </div>
+        <div class="package-grid" id="packageGrid">
+          <article class="package-card reveal" data-category="day">
+            <div class="package-img"><img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=850&q=80" alt="Negombo beach and lagoon"><span class="duration">1 day</span></div>
+            <div class="package-body"><div class="package-top"><h3>Negombo Discovery</h3><span class="rating">N01</span></div>
+              <p>Fish Market, St. Mary's Church, Dutch Canal, lagoon boat trip, Angurukaramulla Temple and Negombo Beach.</p>
+              <div class="package-bottom"><span class="price">Budget: Rs. 3,500–5,500<small>per person</small><br>Luxury: Rs. 18,000–25,000<small>per vehicle</small></span><button class="btn" data-book="Negombo Discovery (N01)">Enquire</button></div>
+            </div>
+          </article>
+          <article class="package-card reveal" data-category="day">
+            <div class="package-img"><img loading="lazy" src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=850&q=80" alt="Colombo city skyline"><span class="duration">1 day</span></div>
+            <div class="package-body"><div class="package-top"><h3>Colombo City Explorer</h3><span class="rating">C01</span></div>
+              <p>Gangaramaya Temple, Independence Memorial Hall, National Museum, Pettah, Red Mosque and Galle Face Green.</p>
+              <div class="package-bottom"><span class="price">Budget: Rs. 3,000–5,000<small>per person</small><br>Luxury: Rs. 20,000–30,000<small>per vehicle</small></span><button class="btn" data-book="Colombo City Explorer (C01)">Enquire</button></div>
+            </div>
+          </article>
+          <article class="package-card reveal" data-category="day">
+            <div class="package-img"><img loading="lazy" src="https://images.unsplash.com/photo-1588598198321-9735fd5e1b5c?auto=format&fit=crop&w=850&q=80" alt="Galle Fort and southern coast"><span class="duration">1 day</span></div>
+            <div class="package-body"><div class="package-top"><h3>Galle Heritage & Beach</h3><span class="rating">G01</span></div>
+              <p>Explore Galle Dutch Fort, Lighthouse, historic streets, Unawatuna Beach and Japanese Peace Pagoda.</p>
+              <div class="package-bottom"><span class="price">Budget: Rs. 5,000–8,000<small>per person</small><br>Luxury: Rs. 28,000–40,000<small>per vehicle</small></span><button class="btn" data-book="Galle Heritage & Beach (G01)">Enquire</button></div>
+            </div>
+          </article>
+          <article class="package-card reveal" data-category="day">
+            <div class="package-img"><img loading="lazy" src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=850&q=80" alt="Kandy Temple of the Tooth"><span class="duration">1 day</span></div>
+            <div class="package-body"><div class="package-top"><h3>Kandy Cultural Experience</h3><span class="rating">K01</span></div>
+              <p>Temple of the Tooth, Kandy Lake, viewpoint, Royal Botanic Gardens and optional cultural dance show.</p>
+              <div class="package-bottom"><span class="price">Budget: Rs. 5,000–8,000<small>per person</small><br>Luxury: Rs. 25,000–38,000<small>per vehicle</small></span><button class="btn" data-book="Kandy Cultural Experience (K01)">Enquire</button></div>
+            </div>
+          </article>
+          <article class="package-card reveal" data-category="day">
+            <div class="package-img"><img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=850&q=80" alt="Ella mountain landscape"><span class="duration">1 day</span></div>
+            <div class="package-body"><div class="package-top"><h3>Ella Nature Adventure</h3><span class="rating">E01</span></div>
+              <p>Nine Arch Bridge, Little Adam's Peak, Ravana Falls, tea plantation experience and Ella town.</p>
+              <div class="package-bottom"><span class="price">Budget: Rs. 4,000–7,000<small>per person</small><br>Luxury: Rs. 18,000–28,000<small>per vehicle</small></span><button class="btn" data-book="Ella Nature Adventure (E01)">Enquire</button></div>
+            </div>
+          </article>
+          <article class="package-card reveal" data-category="fourday">
+            <div class="package-img"><img loading="lazy" src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=850&q=80" alt="West and south Sri Lanka coastline"><span class="duration">4 days / 3 nights</span></div>
+            <div class="package-body"><div class="package-top"><h3>West & South Sri Lanka</h3><span class="rating">R04</span></div>
+              <p>Negombo, Colombo, Galle and Unawatuna. Discover lagoon life, city highlights, heritage streets and southern beaches.</p>
+              <div class="package-bottom"><span class="price">Budget: Rs. 45,000–60,000<small>per person · twin sharing</small><br>Luxury: Rs. 110,000–155,000<small>per person · twin sharing</small></span><button class="btn" data-book="West & South Sri Lanka (R04)">Enquire</button></div>
+            </div>
+          </article>
+          <article class="package-card reveal" data-category="fourday">
+            <div class="package-img"><img loading="lazy" src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=850&q=80" alt="Sri Lankan hill country"><span class="duration">4 days / 3 nights</span></div>
+            <div class="package-body"><div class="package-top"><h3>Hill Country Escape</h3><span class="rating">R05</span></div>
+              <p>Negombo, Kandy and Ella with cultural highlights, Peradeniya Gardens, tea experiences and a scenic train journey.</p>
+              <div class="package-bottom"><span class="price">Budget: Rs. 50,000–70,000<small>per person · twin sharing</small><br>Luxury: Rs. 125,000–175,000<small>per person · twin sharing</small></span><button class="btn" data-book="Hill Country Escape (R05)">Enquire</button></div>
+            </div>
+          </article>
+          <article class="package-card reveal" data-category="fiveday">
+            <div class="package-img"><img loading="lazy" src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=850&q=80" alt="Sri Lankan wildlife and nature"><span class="duration">5 days / 4 nights</span></div>
+            <div class="package-body"><div class="package-top"><h3>Grand Sri Lanka</h3><span class="rating">R06</span></div>
+              <p>A highlights journey through Negombo, Colombo, Kandy, Ella and Galle. Ideal for travellers wanting to see more of the island.</p>
+              <div class="package-bottom"><span class="price">Budget: Rs. 65,000–90,000<small>per person · twin sharing</small><br>Luxury: Rs. 155,000–220,000<small>per person · twin sharing</small></span><button class="btn" data-book="Grand Sri Lanka (R06)">Enquire</button></div>
+            </div>
+          </article>
+        </div>
+        <p style="max-width:900px;margin:24px auto 0;text-align:center;color:var(--muted);font-size:.78rem">Prices are planning estimates in LKR, not confirmed supplier quotations. Multi-day prices are per person sharing a twin room. Final prices depend on group size, accommodation, transport, meals, activities and availability. Some entrance fees, meals and special activities may be extra.</p>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="booking-wrap reveal">
+          <div class="booking-intro"><span class="eyebrow">Your next chapter</span><h2>Let's plan something unforgettable.</h2><p>Tell us a little about the journey you have in mind. Send us your travel details and we will help you choose the right package.</p><div class="booking-points"><span>✦ Personalised travel planning</span><span>✦ Local knowledge, thoughtful service</span><span>✦ No-obligation enquiry</span></div></div>
+          <form class="booking-form" id="bookingForm">
+            <div class="field"><label for="fullName">Full name *</label><input id="fullName" name="name" required placeholder="Your name"></div>
+            <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+            <div class="field"><label for="phone">Phone / WhatsApp *</label><input id="phone" name="phone" type="tel" required pattern="[+0-9() -]{7,20}" placeholder="+94 7X XXX XXXX"></div>
+            <div class="field"><label for="trip">Destination / package *</label><select id="trip" name="trip" required><option value="">Select your journey</option><optgroup label="Sri Lanka"><option>Sigiriya / Cultural Triangle</option><option>Ella / Hill Country</option><option>Kandy</option><option>Galle & Southern Coast</option><option>Mirissa</option><option>Yala Wildlife Safari</option><option>Nuwara Eliya</option><option>Anuradhapura</option></optgroup><optgroup label="One-day tours"><option>Negombo Discovery (N01)</option><option>Colombo City Explorer (C01)</option><option>Galle Heritage & Beach (G01)</option><option>Kandy Cultural Experience (K01)</option><option>Ella Nature Adventure (E01)</option></optgroup><optgroup label="Multi-day holidays"><option>West & South Sri Lanka (R04)</option><option>Hill Country Escape (R05)</option><option>Grand Sri Lanka (R06)</option></optgroup></select></div>
+            <div class="field"><label for="startDate">Departure date *</label><input id="startDate" name="startDate" type="date" required></div>
+            <div class="field"><label for="endDate">Return date</label><input id="endDate" name="endDate" type="date"></div>
+            <div class="field"><label for="adults">Adults</label><select id="adults" name="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+            <div class="field"><label for="children">Children</label><select id="children" name="children"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4+</option></select></div>
+            <div class="field full"><label for="requests">Special requests</label><textarea id="requests" name="requests" placeholder="Tell us about your interests, preferred accommodation or anything else..."></textarea></div>
+            <p class="form-message" id="bookingMessage" role="status">Thank you! Your enquiry has been prepared. Please send it to our team using WhatsApp or email to confirm receipt.</p>
+            <button class="btn btn-dark" type="submit">Send booking enquiry →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container"><div class="section-head reveal"><span class="eyebrow">The Zeylora difference</span><h2>Travel with people who know</h2><p>Thoughtful details make the difference between a trip and a story you'll tell for years.</p></div>
+        <div class="why-grid">
+          <div class="why-card reveal"><div class="why-icon">⌖</div><h3>Local experts</h3><p>Real insight and genuine connections from people who know the island.</p></div>
+          <div class="why-card reveal"><div class="why-icon">✧</div><h3>Made for you</h3><p>Flexible itineraries shaped around your pace, interests and travel style.</p></div>
+          <div class="why-card reveal"><div class="why-icon">♡</div><h3>Honest value</h3><p>Clear recommendations and thoughtful options for your budget.</p></div>
+          <div class="why-card reveal"><div class="why-icon">◷</div><h3>Here when you need us</h3><p>Friendly support before, during and after your journey.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container"><div class="section-head reveal"><span class="eyebrow">A journey made around you</span><h2>Your island adventure starts here</h2><p>Choose your destination, travel style and pace. We will help plan the details.</p></div>
+        <div class="review-card reveal"><div class="stars" id="reviewStars">★★★★★</div><blockquote id="reviewQuote">“Discover Sri Lanka your way — with friendly local support, comfortable travel and experiences to remember.”</blockquote><div class="review-person" id="reviewPerson">The Zeylora Travels experience</div><div class="carousel-controls"><button id="prevReview" aria-label="Previous review">←</button><button id="nextReview" aria-label="Next review">→</button></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photos reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1000&q=85" alt="Beautiful Sri Lankan mountain landscape"><img class="small-photo" loading="lazy" src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=600&q=80" alt="Traveller exploring nature"></div>
+        <div class="about-copy reveal"><span class="eyebrow">Rooted in Ceylon. Open to the world.</span><h2>A little island spirit. A whole world of possibility.</h2><p>Zeylora Travels was imagined with one simple belief: the best journeys begin with a sense of wonder. Our home is Sri Lanka — an island of warm welcomes, ancient stories, emerald hills and beautiful coastlines.</p><p>We bring that same spirit of discovery to every journey, whether you're exploring the heart of Ceylon or taking your first steps into the wider world. Travel should feel personal, effortless and full of moments that stay with you.</p><div class="about-stat"><div><strong>01</strong><span>Island, endless stories</span></div><div><strong>∞</strong><span>Horizons to discover</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container"><div class="section-head reveal"><span class="eyebrow">Postcards from paradise</span><h2>A glimpse of the journey</h2><p>Some places stay with you long after you've left.</p></div>
+        <div class="gallery-grid reveal">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=80" alt="Lush Sri Lankan highlands">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=80" alt="Turquoise tropical ocean">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=700&q=80" alt="Wildlife in natural habitat">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=80" alt="Green mountain valley">
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal"><span class="eyebrow">Let's talk travel</span><h2>Your journey starts with hello.</h2><p>Have a question, an idea or a destination in mind? We'd love to hear from you.</p>
+          <div class="contact-line"><b>✆</b><span>+94 76 352 1789 <small style="display:block;color:var(--muted)">Phone & WhatsApp</small></span></div>
+          <div class="contact-line"><b>✉</b><span>hellozeylora@gmail.com <small style="display:block;color:var(--muted)">Email us anytime</small></span></div>
+          <div class="contact-line"><b>⌖</b><span>Sri Lanka <small style="display:block;color:var(--muted)">Journeys beginning in Ceylon</small></span></div>
+          <div class="socials"><a href="https://www.facebook.com/" aria-label="Facebook">f</a><a href="https://www.instagram.com/" aria-label="Instagram">◎</a><a href="https://www.tiktok.com/" aria-label="TikTok">♪</a></div>
+        </div>
+        <div class="contact-panel reveal"><form class="contact-form" id="contactForm"><div class="field"><label for="contactName">Your name</label><input id="contactName" required placeholder="Name"></div><div class="field"><label for="contactEmail">Email</label><input id="contactEmail" type="email" required placeholder="Email address"></div><div class="field full"><label for="contactSubject">What can we help with?</label><input id="contactSubject" required placeholder="I'm interested in..."></div><div class="field full"><label for="contactMessage">Message</label><textarea id="contactMessage" required placeholder="Tell us a little more..."></textarea></div><button class="btn btn-dark" type="submit">Send a message →</button><p class="form-message" id="contactMessageStatus">Thanks! Your message is ready to send. Your email app will open so you can send your enquiry.</p></form>
+          <iframe class="map-frame" loading="lazy" title="Map of Sri Lanka" src="https://www.google.com/maps?q=Sri%20Lanka&output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><div class="footer-grid">
+    <div><a class="brand footer-brand" href="#home"><span class="brand-mark">Z</span><span>ZEYLORA<small style="color:#f3c477">TRAVELS · SRI LANKA</small></span></a><p>From the heart of Ceylon to horizons beyond. Let's make your next journey unforgettable.</p></div>
+    <div><h4>Explore</h4><div class="footer-links"><a href="#destinations">Destinations</a><a href="#packages">Tour packages</a><a href="#booking">Book a journey</a><a href="#about">Our story</a></div></div>
+    <div><h4>Get in touch</h4><div class="footer-links"><a href="tel:+94763521789">+94 76 352 1789</a><a href="mailto:hellozeylora@gmail.com">hellozeylora@gmail.com</a><a href="#contact">Contact us</a><a href="#contact">Travel support</a></div></div>
+    <div><h4>A little inspiration</h4><p>Sign up for travel ideas, island stories and special offers.</p><form class="newsletter" id="newsletter"><input type="email" required placeholder="Your email" aria-label="Your email"><button type="submit">Join</button></form><small id="newsletterStatus" style="font-size:.7rem"></small></div>
+  </div><div class="copyright">© <span id="year"></span> Zeylora Travels. All rights reserved. · Explore Sri Lanka. Travel with Comfort..</div></div></footer>
+  <a class="whatsapp" href="https://wa.me/94763521789?text=Hello%20Zeylora%20Travels%2C%20I%27d%20like%20to%20plan%20a%20trip." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">☏</a>
+
+  <script>
+    // Mobile navigation
+    const menuToggle=document.getElementById('menuToggle'),navLinks=document.getElementById('navLinks');
+    menuToggle.addEventListener('click',()=>navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+    // Set date inputs to today or later, and keep return date after departure.
+    const today=new Date();const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    document.getElementById('quickDate').min=localToday;document.getElementById('startDate').min=localToday;document.getElementById('endDate').min=localToday;
+    document.getElementById('startDate').addEventListener('change',e=>{document.getElementById('endDate').min=e.target.value;if(document.getElementById('endDate').value&&document.getElementById('endDate').value<e.target.value)document.getElementById('endDate').value='';});
+
+    // Quick search carries selections into the booking enquiry.
+    document.getElementById('quickSearch').addEventListener('submit',e=>{
+      e.preventDefault();const dest=document.getElementById('quickDestination').value,date=document.getElementById('quickDate').value,guests=document.getElementById('quickGuests').value;
+      if(dest)document.getElementById('trip').value=dest;
+      if(date)document.getElementById('startDate').value=date;
+      const count=parseInt(guests,10);if(count<=5)document.getElementById('adults').value=String(count);
+      document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+    });
+
+    // Package category filters.
+    document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{
+      document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');
+      document.querySelectorAll('.package-card').forEach(card=>{card.style.display=button.dataset.filter==='all'||card.dataset.category===button.dataset.filter?'':'none';});
+    }));
+    // Package buttons preselect the booking form.
+    document.querySelectorAll('[data-book]').forEach(button=>button.addEventListener('click',()=>{
+      document.getElementById('trip').value=button.dataset.book;document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+    }));
+
+
+    // Booking enquiry validation and WhatsApp hand-off (no payment or server booking is performed).
+    document.getElementById('bookingForm').addEventListener('submit',e=>{
+      e.preventDefault();const form=e.currentTarget;if(!form.reportValidity())return;
+      const data=new FormData(form);const message=[
+        'Hello Zeylora Travels! I would like to enquire about a trip.',
+        'Name: '+data.get('name'),'Email: '+data.get('email'),'Phone: '+data.get('phone'),
+        'Destination/package: '+data.get('trip'),'Departure: '+data.get('startDate'),'Return: '+(data.get('endDate')||'Flexible'),
+        'Adults: '+data.get('adults'),'Children: '+data.get('children'),'Special requests: '+(data.get('requests')||'None')
+      ].join('\n');
+      document.getElementById('bookingMessage').style.display='block';
+      const wa='https://wa.me/94763521789?text='+encodeURIComponent(message);
+      const handoff=document.createElement('a');handoff.href=wa;handoff.target='_blank';handoff.rel='noopener';handoff.className='btn';handoff.textContent='Continue on WhatsApp →';handoff.style.gridColumn='1/-1';form.querySelector('.btn[type="submit"]').after(handoff);
+    });
+
+    // Contact form creates an email draft in the visitor's mail app.
+    document.getElementById('contactForm').addEventListener('submit',e=>{
+      e.preventDefault();const name=document.getElementById('contactName').value,email=document.getElementById('contactEmail').value,subject=document.getElementById('contactSubject').value,msg=document.getElementById('contactMessage').value;
+      const body=encodeURIComponent('From: '+name+'\nReply to: '+email+'\n\n'+msg);
+      document.getElementById('contactMessageStatus').style.display='block';
+      window.location.href='mailto:hellozeylora@gmail.com'+encodeURIComponent(subject)+'&body='+body;
+    });
+    document.getElementById('newsletter').addEventListener('submit',e=>{e.preventDefault();document.getElementById('newsletterStatus').textContent='Thank you for joining us! Connect a mailing-list service to store subscribers.';e.currentTarget.reset();});
+
+    // Simple testimonial carousel.
+    const reviews=[
+      {quote:'“Discover Sri Lanka your way — with friendly local support, comfortable travel and experiences to remember.”',person:'The Zeylora Travels experience'},
+      {quote:'“From the hill-country train ride to quiet evenings by the sea, everything felt personal and beautifully planned.”',person:'Sophie · Australia'},
+      {quote:'“We wanted a trip with culture, nature and a little adventure. Zeylora helped us find the perfect balance.”',person:'Daniel & Mia · Germany'}
+    ];let reviewIndex=0;
+    function showReview(){document.getElementById('reviewQuote').textContent=reviews[reviewIndex].quote;document.getElementById('reviewPerson').textContent=reviews[reviewIndex].person;}
+    document.getElementById('prevReview').addEventListener('click',()=>{reviewIndex=(reviewIndex+reviews.length-1)%reviews.length;showReview();});
+    document.getElementById('nextReview').addEventListener('click',()=>{reviewIndex=(reviewIndex+1)%reviews.length;showReview();});
+
+    // Reveal sections as they enter the viewport.
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
